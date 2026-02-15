@@ -1,0 +1,5 @@
+node_modules
+dist
+PORT = process.env.PORT || 3000
+PORT = process.env.PORT || 3800
+PORT = process.env.PORT || 6000
